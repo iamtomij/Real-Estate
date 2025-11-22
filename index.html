@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate</title>
+    <!-- https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css -->
+    <link rel="stylesheet" href="./style.css">
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/fontawesome.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/fontawesome.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/whiteboard-semibold.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/whiteboard-semibold.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/thumbprint-light.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/thumbprint-light.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/slab-press-regular.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/slab-press-regular.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/slab-regular.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/slab-regular.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-duotone-thin.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-duotone-thin.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-duotone-solid.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-duotone-solid.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-duotone-regular.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-duotone-regular.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-duotone-light.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-duotone-light.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-thin.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-thin.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-solid.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-solid.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-regular.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-regular.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-light.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-light.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/notdog-duo-solid.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/notdog-duo-solid.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/notdog-solid.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/notdog-solid.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/jelly-fill-regular.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/jelly-fill-regular.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/jelly-duo-regular.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/jelly-duo-regular.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/jelly-regular.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/jelly-regular.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/etch-solid.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/etch-solid.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/duotone-thin.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/duotone-thin.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/duotone.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/duotone.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/duotone-regular.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/duotone-regular.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/duotone-light.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/duotone-light.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/thin.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/thin.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/solid.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/solid.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/regular.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/regular.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/light.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/light.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/brands.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/brands.css">
+    </noscript>
+
+    <link
+      defer
+      media="print"
+      onload="this.media='all'"
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/chisel-regular.css">
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://site-assets.fontawesome.com/releases/v7.0.1/css/chisel-regular.css">
+    </noscript>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- header section starts -->
+    <header>
+      <nav>
+        <div class="container">
+          <div class="nav_wrapper">
+            <img src="./assest/logo.png" alt="logo">
+            <ul>
+              <li>Home</li>
+              <li>About</li>
+              <li>Properties</li>
+              <li>Contact</li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <section id="banner">
+        <div class="container">
+          <div class="banner_wrapper">
+            <div class="left">
+              <h1>Temukan Hunian Keluarga Sesuai Keinginanmu</h1>
+              <p>Menyediakan hunian bagi keluarga anda dengan varian pilihan dan
+                lokasi yang strategis di kota anda dengan cara yang lebih
+                mudah.</p>
+              <div class="input_box">
+                <input type="text"
+                  placeholder="Search location, properties, residental group">
+                <i class="fa-solid fa-location-dot"></i>
+                <button>Search</button>
+              </div>
+            </div>
+            <div class="right"></div>
+            <img src="./assest/banner.png" alt="baneer">
+          </div>
+        </div>
+      </section>
+    </header>
+    <!-- header section ends -->
+    <main>
+      <section id="properti">
+        <div class="container">
+          <h2>Tahapan Pembelian Properti yang Mudah dan Cepat</h2>
+          <div class="properti_wrapper">
+            <div class="item" id="box1">
+              <h3>Proses Booking</h3>
+              <p>Pembayaran dalam bentuk sejumlah uang sebagai komitmen memesan
+                unit properti tertentu.</p>
+              <button class="btn1">Baca lebih Lanjut</button>
+            </div>
+            <div class="item" id="box2">
+              <h3>Proses Booking</h3>
+              <p>Pembayaran dalam bentuk sejumlah uang sebagai komitmen memesan
+                unit properti tertentu.</p>
+              <button class="btn1">Baca lebih Lanjut</button>
+            </div>
+            <div class="item" id="box3">
+              <h3>Proses Booking</h3>
+              <p>Pembayaran dalam bentuk sejumlah uang sebagai komitmen memesan
+                unit properti tertentu.</p>
+              <button class="btn1">Baca lebih Lanjut</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- residen section start -->
+    <section id="residen">
+      <div class="container">
+        <div class="title">
+          <h5>Pilihan konsumen</h5>
+          <h3>Residen Favorit</h3>
+          <div>
+            <div class="residen_wrapper">
+              <div class="left">
+                <img src="./assest/house1.png" alt="house1">
+                <img class="residenhouse2" src="./assest/house2.png"
+                  alt="house2">
+              </div>
+              <div class="right">
+                <h2>Bangunan yang dirancang oleh Aristektur Handal</h2>
+                <p>Tanpa diragukan, properti yang disediakan dalam webiste kami
+                  merupakan hasil kerjasama secara profesional dengan para
+                  Arsitektur ternama dan Developer yang terpercaya.</p>
+                <button>Hubungi Kami</button>
+                <button>Explore lebih banyak</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- residen section end -->
+    <!-- Residen Berbagai Kota Start -->
+    <section id="residen_kota">
+      <div class="container">
+        <p class="subtitle">Pilihan Auditor</p>
+        <h2>Residen Berbagai Kota</h2>
+
+        <div class="residen_kota_wrapper">
+          <!-- Card 1 -->
+          <div class="residen_kota_card">
+            <img src="./assest/home1.png" alt="Magnolia Surabaya" />
+            <h3>Magnolia Surabaya</h3>
+            <p>Jl. Gatot Subroto No.KM.6,8, RT.001/RW.008, Jatake, Kec.
+              Jatiuwung, Kota Tangerang, Banten 15136</p>
+          </div>
+          <div class="residen_kota_card">
+            <img src="./assest/home1.png" alt="Magnolia Surabaya" />
+            <h3>Magnolia Surabaya</h3>
+            <p>Jl. Gatot Subroto No.KM.6,8, RT.001/RW.008, Jatake, Kec.
+              Jatiuwung, Kota Tangerang, Banten 15136</p>
+          </div><div class="residen_kota_card">
+            <img src="./assest/home1.png" alt="Magnolia Surabaya" />
+            <h3>Magnolia Surabaya</h3>
+            <p>Jl. Gatot Subroto No.KM.6,8, RT.001/RW.008, Jatake, Kec.
+              Jatiuwung, Kota Tangerang, Banten 15136</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Residen Berbagai Kota End -->
+
+    <!-- kami frame start -->
+    <section id="kami">
+      <div class="container">
+        <div>
+          <h3>Hubungi Kami</h3>
+        </div>
+        <div class="lastflex">
+          <div class="contact_box">
+          <div class="box">
+          <div>
+            <div class="kami_wrapper">
+              <i class="fa-solid fa-phone"></i>
+              <div class="callinfo">
+                <p>Call</p>
+                <p>+6281232936733</p>
+              </div>
+            </div>
+            <button>Call Now</button>
+          </div>
+
+        </div>
+        <div class="box">
+          <div>
+            <div class="kami_wrapper">
+              <i class="fa-solid fa-phone"></i>
+              <div class="callinfo">
+                <p>Call</p>
+                <p>+6281232936733</p>
+              </div>
+            </div>
+            <button>Call Now</button>
+          </div>
+
+        </div>
+        </div>
+        <div class="rightpart">
+          <h4>Penghargaan</h4>
+          <img src="./assest/award.png" alt="award">
+        </div>
+        </div>
+        
+
+      </div>
+    </section>
+    <!-- kami frmae end  -->
+
+    <!-- footer section start -->
+    <!-- <footer>
+      <div class="container">
+        <div class="footer_wrapper">
+          <div class="left">
+            <img src="./assest/logo.png" alt="logo">
+            <div class="social_icon">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer> -->
+    <!-- footer section end -->
+  </body>
+</html>
